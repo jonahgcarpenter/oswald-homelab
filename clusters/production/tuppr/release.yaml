@@ -11,4 +11,4 @@ spec:
         kind: HelmRepository
         name: home-operations
         namespace: tuppr
-      version: "0.5.14"
+      version: "0.5.15"

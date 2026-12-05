@@ -2029,12 +2029,12 @@ data:
         ]
       },
       "time": {
-        "from": "now-3h",
+        "from": "now-12h",
         "to": "now"
       },
       "timepicker": {},
       "timezone": "browser",
-      "title": "llama.cpp Monitoring",
+      "title": "Llama.cpp",
       "uid": "llamacpp-monitoring",
       "version": 2,
       "weekStart": "",

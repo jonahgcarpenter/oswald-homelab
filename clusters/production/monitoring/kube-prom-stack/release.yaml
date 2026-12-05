@@ -91,6 +91,9 @@ spec:
           - job_name: "truenas-exporter"
             static_configs:
               - targets: ["truenas-exporter.monitoring.svc.cluster.local:9100"]
+          - job_name: "llama-cpp-exporter"
+            static_configs:
+              - targets: ["192.168.4.189:8080"]
           - job_name: "frigate"
             metrics_path: "/api/metrics"
             static_configs:

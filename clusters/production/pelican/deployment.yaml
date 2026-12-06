@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pelican
+  labels:
+    app.kubernetes.io/name: pelican
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: pelican
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: pelican
+    spec:
+      containers:
+        - name: panel
+          image: ghcr.io/pelican/panel:v1.0.0-rc.4
+          ports:
+            - name: http
+              containerPort: 80
+              protocol: TCP
+          env:
+            - name: XDG_DATA_HOME
+              value: /pelican-data
+            - name: APP_URL
+              value: https://pelican.home.jonahsserver.com
+            - name: BEHIND_PROXY
+              value: "true"
+            - name: TRUSTED_PROXIES
+              value: 10.0.0.0/8
+          volumeMounts:
+            - name: pelican
+              mountPath: /pelican-data
+              subPath: data
+            - name: pelican
+              mountPath: /var/www/html/plugins
+              subPath: plugins
+      volumes:
+        - name: pelican
+          persistentVolumeClaim:
+            claimName: pelican-pvc

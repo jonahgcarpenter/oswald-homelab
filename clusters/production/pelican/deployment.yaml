@@ -16,6 +16,8 @@ spec:
       labels:
         name: pelican
     spec:
+      securityContext:
+        fsGroup: 82
       containers:
         - name: panel
           image: ghcr.io/pelican/panel:v1.0.0-rc.4

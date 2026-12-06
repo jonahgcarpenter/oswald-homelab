@@ -31,6 +31,9 @@ spec:
         accessModes:
           - ReadWriteOnce
         size: 1Gi
+        extraPvcLabels:
+          recurring-job.longhorn.io/source: enabled
+          recurring-job-group.longhorn.io/backups: enabled
 
       admin:
         existingSecret: "grafana-admin-credentials"

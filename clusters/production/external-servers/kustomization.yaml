@@ -5,5 +5,5 @@ resources:
   - ./pve-0
   - ./unifi
   - ./truenas
-  - ./homebridge
   - ./kvm
+  - ./pelican-wing

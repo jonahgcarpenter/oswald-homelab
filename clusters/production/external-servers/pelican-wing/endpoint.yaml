@@ -1,16 +1,16 @@
 apiVersion: discovery.k8s.io/v1
 kind: EndpointSlice
 metadata:
-  name: homebridge-slice
+  name: pelican-wing-slice
   labels:
-    kubernetes.io/service-name: homebridge
+    kubernetes.io/service-name: pelican-wing
 addressType: IPv4
 ports:
-  - name: http
+  - name: wings
     protocol: TCP
-    port: 8581
+    port: 8080
 endpoints:
   - addresses:
-      - "192.168.4.52"
+      - "192.168.4.202"
     conditions:
       ready: true

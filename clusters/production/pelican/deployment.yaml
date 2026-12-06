@@ -10,11 +10,11 @@ spec:
     type: Recreate
   selector:
     matchLabels:
-      app.kubernetes.io/name: pelican
+      name: pelican
   template:
     metadata:
       labels:
-        app.kubernetes.io/name: pelican
+        name: pelican
     spec:
       containers:
         - name: panel

@@ -7,7 +7,7 @@ metadata:
 spec:
   type: ClusterIP
   selector:
-    app: pelican
+    name: pelican
   ports:
     - port: 80
       targetPort: http

@@ -1,0 +1,14 @@
+---
+apiVersion: bitnami.com/v1alpha1
+kind: SealedSecret
+metadata:
+  name: llm-api-key
+  namespace: monitoring
+spec:
+  encryptedData:
+    token: AgAiAEnyetFpKDizx5n/GIiioXMPlb2Dl8udH7/+xXy/p6A36TTFFL2bH7mvrS4yvLcfwiDwPPu92g0u+Yul06OP5H4qwdyeJoN96wRYmoE9GLLSTgQad/EToasl+Q6+Srl8JGoulMvToGnZo3hciGQ3jgxx+LQMjPEnXUTf1pWBlPcTAGWSRlvsyIgKr//As0r6yKWpIWX+m/pY6Mtf0ad4P3vTmGigqpFxfF+dJT3Bnv9SknTBNB0vA0C3u/HMed520gI1EY5NmZSTTs8+pLGA+KJhavG0RDiQm0TfFwkTQaSejcXzjRhVLdfyEWP/BW1O8O5b6CN91MObQrMNN1Bqz2vr+f7mh3Y0srhszMallYZlYHg1dzdiWHGQEF3YIMvg0DPIVwx7DwNm8XCfh1LGurfXlc3Aifw9MApAML5iN5VEoijZr0wo/mUxn9TMRjbqexhGW6r+hy3NPrnn6mZ0MIvZr3quvcRKhiZCaViX+jnCvmCzO+24nlqNb2aXq0P7OwLcXUT5SaIimmg293do0YomxFF9g9TwKZ4H8qtOeq0E8OypGGHcrc+KDEEgOTvOU8DHen4J62O8Jenp+NxDoPX5WKj99hlhUvKaZRQ5KN4HrQeWNU/1quYwG4+utkqQ24HF1Vfvn9/79/D9MDfsqN3B3o9lJ+qQeJnOrS5WT/tOtCe3NbSQuWXDuRrIrPkpn4YjORD/Ucrq7EOM+ZKUqDq6htUHtIOg7glcnq5S9RrVHfUbrdiKlVUH+H2DWTmqj0oFY3abJbm2U5IKzzUf
+  template:
+    metadata:
+      name: llm-api-key
+      namespace: monitoring
+    type: Opaque

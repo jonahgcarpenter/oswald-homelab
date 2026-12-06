@@ -5,6 +5,7 @@ resources:
   - helm-repo.yaml
   - sealed-ui-creds.yaml
   - sealed-has-webhook.yaml
+  - sealed-llm-api-key.yaml
   - release.yaml
   - alert-manager-config.yaml
   - ingress.yaml
